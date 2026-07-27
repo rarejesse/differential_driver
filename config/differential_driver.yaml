@@ -1,0 +1,12 @@
+differential_driver:
+  ros__parameters:
+    initial_state: [1.0, 0.0, 0.0, 0.0, 0.0] # x, y, theta, phi_left, phi_right
+    wheel_radius: 0.1
+    wheel_base: 0.7
+
+    rpm_left: 10.0
+    rpm_right: 20.0
+    update_rate: 10.0
+
+    # reset_interval: 5.0 #automatically reset the robot to the origin, 
+
