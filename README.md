@@ -2,6 +2,8 @@
 Demonstrates the forward kinnematics of a 2-wheel differential drive robot. Add this package to an existing ROS2 workspace and build.
 
 
+![RViz screenshot](images/rviz.png)
+
 ```
 ros2 launch differential_driver differential_driver.launch.py 
 ```
